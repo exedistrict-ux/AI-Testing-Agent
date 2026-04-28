@@ -1,0 +1,30 @@
+.git
+.gitignore
+.gcloudignore
+
+# Node.js
+**/node_modules/
+**/dist/
+**/.next/
+**/out/
+**/build/
+.npm
+.eslintcache
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.venv/
+**/venv/
+**/env/
+**/.pytest_cache/
+
+# Local env files
+**/.env
+**/.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
